@@ -1,26 +1,244 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html> <!-- Indica al explorador que el documento es HTML5 -->
+<html lang="en"><!-- Es la etiqueta principal que engloba al resto de las etiquetas, lang define el lenguaje -->
+
+<head><!-- Es la cabeza del documento, contiene los metadatos de la pagina -->
     <meta charset="UTF-8">
+    <!-- Indica al navegador que tipo de caracterres contiene la pagina, UTF-8 es un tipo de codigicacion que tiene la mayoria de los caracteres -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Document</title><!-- Muestra el titulo de la pagina, aparece en la solapa del navegador -->
 </head>
+
 <body>
-    <h1>Hola Mundo! (esto es h1)</h1>
-    <h2>Esto es un h2</h2>
-    <h3>Esto es un h3</h3>
-    <h4>Esto es un h4</h4>
-    <h5>Esto es un h5</h5>
-    <h6>Esto es un h6</h6>
+
+    <ul>
+        <li><a href="#parrafos">Parrafos</a></li>
+        <li><a href="#vinculos">Vinculos</a></li>
+        <li><a href="#imagenes">Imagenes</a></li>
+        <li><a href="#listas">Listas</a></li>
+        <li><a href="#tablas">Tablas</a></li>
+        <li><a href="#iframes">Iframes</a></li>
+        <li><a href="#formularios">Formularios</a></li>
+    </ul>
+
+
+    <h1 id="h1">Hola Mundo! (esto es h1)</h1><!-- Etiqueta heading sirve para crear titulos -->
+    <h2>Esto es un h2</h2><!-- Etiqueta heading sirve para crear titulos -->
+    <h3>Esto es un h3</h3><!-- Etiqueta heading sirve para crear titulos -->
+    <h4>Esto es un h4</h4><!-- Etiqueta heading sirve para crear titulos -->
+    <h5>Esto es un h5</h5><!-- Etiqueta heading sirve para crear titulos -->
+    <h6>Esto es un h6</h6><!-- Etiqueta heading sirve para crear titulos -->
     <hr>
 
-    <h2>Parrafos</h2>
+    <h2 id="parrafos">Parrafos</h2>
 
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur quod aliquid blanditiis! Ipsa corrupti qui quos consectetur, ut rem, maxime itaque dolorem natus molestiae obcaecati quo vitae earum, accusamus dicta.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur quod aliquid blanditiis! Ipsa corrupti qui
+        quos consectetur, ut rem, maxime itaque dolorem natus molestiae obcaecati quo vitae earum, accusamus dicta.</p>
+    <!--  -->
 
     <p>Lorem ipsum dolor sit amet.</p>
 
-    <p title="Este parrafo contiene un span">Lorem ipsum dolor <span style="color:rgb(255, 0, 0);">sit amet consectetur</span> adipisicing elit. Odit, blanditiis?</p>
+    <p title="Este parrafo contiene un span">Lorem ipsum dolor <span style="color:rgb(255, 0, 0);">sit amet
+            consectetur</span> adipisicing elit. Odit, blanditiis?</p>
 
+    <hr>
+
+    <h2 id="vinculos">Vinculos</h2>
+    <a href="www.google.com">Ir a Google (este no funciona)</a><br><br>
+    <a href="https://www.google.com" target="_blank">Ir a Google</a><br><br>
+
+    <a href="mailto:direccion1@mail.com; direccion2@mail.com">Enviar un mail a dos destinatarios</a><br><br>
+
+    <a
+        href="mailto:direccion1@mail.com?cc=direccion2@mail.com&bcc=direccion3@mail.com&subject=Asunto del mail&body=cuerpo del mail">Enviar
+        un mail completo</a>
+
+    <hr>
+
+    <h2 id="imagenes">Imagenes</h2>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/960px-HTML5_logo_and_wordmark.svg.png"
+        height="25" alt="Logo HTML" title="Imagen insertada desde internet">
+
+    <figure>
+        <img src="./img/logo_html.png" alt="Logo HTML">
+        <figcaption>Logo HTML insertado localmente</figcaption>
+    </figure>
+
+    <a href="https://code.visualstudio.com/" target="_blank"><img src="./img/logo_vsc.png" alt="Logo VSC"
+            width="150"></a>
+    <hr>
+
+    <h2 id="listas">Listas</h2>
+    <h3>Listas desordenadas</h3>
+    <ul>
+        <li>Listas</li>
+        <li>Tablas</li>
+        <li>Iframes</li>
+    </ul>
+
+    <h3>Listas ordenadas</h3>
+
+    <ol>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <ol type="a" start="6">
+            <li>Item 2.a</li>
+            <li>Item 2.b</li>
+            <li>Item 2.c</li>
+        </ol>
+    </ol>
+
+    <h3>Listas de definicion</h3>
+
+    <dl>
+        <dt>Perro</dt>
+        <dd>Ladra</dd>
+        <dd>Tiene patas</dd>
+        <dd>Consume alimento</dd>
+        <dt>Auto</dt>
+        <dd>Tiene bocina</dd>
+        <dd>Tiene ruedas</dd>
+        <dd>Consume combustible</dd>
+    </dl><br><br>
+
+    <h3 id="tablas">Tablas</h3>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Encabezado 1</th>
+                <th>Encabezado 2</th>
+                <th>Encabezado 3</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>F2C1</td>
+                <td>F2C2</td>
+                <!-- <td>F2C3</td> -->
+                <td rowspan="2">F2y3C3</td>
+            </tr>
+            <tr>
+                <td colspan="2">F3C1y2</td>
+                <!-- <td>F3C3</td> -->
+            </tr>
+            <tr>
+                <td>F4C1</td>
+                <td>F4C2</td>
+                <td>F4C3</td>
+            </tr>
+            <tr>
+                <td>F5C1</td>
+                <td>F5C2</td>
+                <td>F5C3</td>
+            </tr>
+        </tbody>
+    </table>
+    <hr>
+
+    <h3 id="iframes">Iframes</h3>
+
+    <ul>
+        <li><a target="ventana"
+                href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.4718068934676!2d-58.392148199999994!3d-34.61751559999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccade51ac2f05%3A0x412d9275d44ddba8!2sIFTS%20N%C2%B024!5e0!3m2!1ses!2sar!4v1774483742620!5m2!1ses!2sar">Map
+                IFTS24</a></li>
+        <li><a target="ventana" href="https://www.ifts24.edu.ar/">Web IFTS24</a></li>
+        <li><a target="ventana" href="https://guarani-autogestionagencia.bue.edu.ar/acceso">SIU Guarani</a></li>
+        <li><a target="ventana" href="https://www.youtube.com/embed/j_VjWO9CwsE">Video de Youtube</a></li>
+    </ul>
+
+    <iframe name="ventana"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.4718068934676!2d-58.392148199999994!3d-34.61751559999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccade51ac2f05%3A0x412d9275d44ddba8!2sIFTS%20N%C2%B024!5e0!3m2!1ses!2sar!4v1774483742620!5m2!1ses!2sar"
+        width="300" height="200" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <hr>
+    <h3 id="formularios">Formularios</h3>
+
+    <form>
+        <fieldset>
+            <legend>Datos personales</legend>
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" placeholder="Ingrese su nombre"><br><br>
+
+            <label for="mail">Email:</label>
+            <input type="email" name="" id="mail"><br><br>
+
+            <label for="pass">Password</label>
+            <input type="password" name="" id="pass"><br><br>
+
+            <label for="edad">Edad</label>
+            <input type="number"><br><br>
+        </fieldset>
+        <br><br>
+
+        <fieldset>
+            <legend>Fechas y horas</legend>
+            <label for="date">Fecha</label>
+            <input type="date" id="date"><br><br>
+
+            <label for="dateh">Fecha con hora</label>
+            <input type="datetime-local" id="dateh"><br><br>
+
+            <label for="mes">Mes</label>
+            <input type="month" id="mes"><br><br>
+
+            <label for="week">Semana</label>
+            <input type="week" id="week"><br><br>
+
+            <label for="dateh">Hora</label>
+            <input type="time" id="hora"><br><br>
+        </fieldset>
+        <br><br>
+
+
+        <fieldset>
+            <legend>Selector de color</legend>
+            <label for="color">Seleccione color</label>
+            <input type="color" id="color">
+        </fieldset>
+        <br><br>
+
+        <fieldset>
+            <legend>CheckBox</legend>
+            <input type="checkbox" name="" id="check1">
+            <label for="check1">Seleccionar opcion 1</label><br>
+            <input type="checkbox" name="" id="check2">
+            <label for="check2">Seleccionar opcion 2</label><br>
+            <input type="checkbox" name="" id="check3">
+            <label for="check3">Seleccionar opcion 3</label><br>
+        </fieldset>
+        <br><br>
+
+        <fieldset>
+            <legend>Radio Buttons</legend>
+            <input type="radio" name="radios" id="radio1">
+            <label for="radio1">opcion 1</label><br>
+            <input type="radio" name="radios" id="radio2">
+            <label for="radio2">opcion 2</label><br>
+            <input type="radio" name="radios" id="radio3">
+            <label for="radio3">opcion 3</label><br>
+        </fieldset>
+        <br><br>
+
+        <fieldset>
+            <legend>Select</legend>
+            <label for="selector">Seleccionar opcion</label>
+            <select name="" id="selector">
+                <option value="0" disabled selected>Elija una opcion</option>
+                <option value="1">Opcion 1</option>
+                <option value="2">Opcion 2</option>
+                <option value="3">Opcion 3</option>
+            </select>
+        </fieldset>
+        <br><br>
+
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Borrar">
+
+    </form>
+
+    <br><br><br>
+    <a href="#h1">Volver arriba</a>
 </body>
+
 </html>
